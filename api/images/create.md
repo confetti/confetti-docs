@@ -10,25 +10,25 @@ Create a new image.
 
 ## Attributes
 
-| Attribute      | Type   | Description                  |
-| -------------- | ------ | ---------------------------- |
-| `type` *       | string |                              |
-| `provider`     | string | Image provider, e.g. "s3".   |
-| `public_id`    | string | Provider-specific image key. |
-| `url`          | string |                              |
-| `base64`       | string |                              |
-| `description`  | string |                              |
-| `title`        | string |                              |
-| `link`         | string |                              |
-| `order`        | number |                              |
-| `width`        | number |                              |
-| `height`       | number |                              |
-| `content`      | object |                              |
-| `blockId`      | number |                              |
-| `blockStyleId` | number |                              |
-| `themeId`      | number |                              |
-| `eventId`      | number |                              |
-| `workspaceId`  | number |                              |
+| Attribute     | Type   | Description                                                                                                               |
+| ------------- | ------ | ------------------------------------------------------------------------------------------------------------------------- |
+| `type` *      | string |                                                                                                                           |
+| `provider`    | string | Image provider, e.g. "s3".                                                                                                |
+| `public_id`   | string | Provider-specific image key.                                                                                              |
+| `url`         | string |                                                                                                                           |
+| `base64`      | string |                                                                                                                           |
+| `title`       | string |                                                                                                                           |
+| `description` | string |                                                                                                                           |
+| `link`        | string | URL the image links to, where the block shows links.                                                                      |
+| `alt`         | string | Alternative text for screen readers.                                                                                      |
+| `order`       | number |                                                                                                                           |
+| `width`       | number |                                                                                                                           |
+| `height`      | number |                                                                                                                           |
+| `content`     | object | Provider metadata, e.g. color and blurHash for static images. Set title, description, link and alt with their own fields. |
+| `blockId`     | number |                                                                                                                           |
+| `themeId`     | number |                                                                                                                           |
+| `eventId`     | number |                                                                                                                           |
+| `workspaceId` | number |                                                                                                                           |
 
 > Fields marked with **\*** are required.
 

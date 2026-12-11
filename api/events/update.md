@@ -10,45 +10,48 @@ Update an existing event. Only the attributes you include are changed.
 
 ## Attributes
 
-| Attribute                | Type    | Description                      |
-| ------------------------ | ------- | -------------------------------- |
-| `name`                   | string  |                                  |
-| `startDate`              | string  |                                  |
-| `endDate`                | string  |                                  |
-| `status`                 | enum    | `draft`, `open`, `cancelled`     |
-| `signupType`             | enum    | `rsvp`, `tickets`                |
-| `signupStartAt`          | string  |                                  |
-| `signupEndAt`            | string  |                                  |
-| `privacyVisibility`      | enum    | `everyone`, `invite`, `password` |
-| `privacyAttendability`   | enum    | `everyone`, `invite`, `password` |
-| `privacyPassword`        | string  |                                  |
-| `rsvpLimit`              | number  |                                  |
-| `email`                  | string  |                                  |
-| `timeZone`               | string  |                                  |
-| `continuous`             | boolean |                                  |
-| `slug`                   | string  |                                  |
-| `primaryColor`           | string  |                                  |
-| `contrastColor`          | string  |                                  |
-| `signupColor`            | string  |                                  |
-| `textColor`              | string  |                                  |
-| `secondaryContrastColor` | string  |                                  |
-| `hasAdvancedColors`      | boolean |                                  |
-| `fontNormal`             | string  |                                  |
-| `fontNormalCategory`     | string  |                                  |
-| `fontNormalVariant`      | string  |                                  |
-| `fontHeading`            | string  |                                  |
-| `fontHeadingCategory`    | string  |                                  |
-| `fontHeadingVariant`     | string  |                                  |
-| `buttonBorderRadius`     | number  |                                  |
-| `customCss`              | string  |                                  |
-| `shareTitle`             | string  |                                  |
-| `shareDescription`       | string  |                                  |
-| `summary`                | string  |                                  |
-| `smsSenderName`          | string  |                                  |
-| `ticketsPerPurchase`     | number  |                                  |
-| `locationName`           | string  |                                  |
-| `locationPlace`          | object  |                                  |
-| `workspaceId`            | number  |                                  |
+| Attribute                | Type    | Description                              |
+| ------------------------ | ------- | ---------------------------------------- |
+| `name`                   | string  |                                          |
+| `startDate`              | string  |                                          |
+| `endDate`                | string  |                                          |
+| `status`                 | enum    | `draft`, `open`, `cancelled`             |
+| `signupType`             | enum    | `rsvp`, `tickets`                        |
+| `signupStartAt`          | string  |                                          |
+| `signupEndAt`            | string  |                                          |
+| `privacyVisibility`      | enum    | `everyone`, `invite`, `password`         |
+| `privacyAttendability`   | enum    | `everyone`, `invite`, `password`         |
+| `privacyPassword`        | string  |                                          |
+| `rsvpLimit`              | number  |                                          |
+| `email`                  | string  |                                          |
+| `timeZone`               | string  |                                          |
+| `continuous`             | boolean |                                          |
+| `slug`                   | string  |                                          |
+| `primaryColor`           | string  |                                          |
+| `contrastColor`          | string  |                                          |
+| `signupColor`            | string  |                                          |
+| `textColor`              | string  |                                          |
+| `secondaryContrastColor` | string  |                                          |
+| `hasAdvancedColors`      | boolean |                                          |
+| `fontNormal`             | string  |                                          |
+| `fontNormalCategory`     | string  |                                          |
+| `fontNormalVariant`      | string  |                                          |
+| `fontHeading`            | string  |                                          |
+| `fontHeadingCategory`    | string  |                                          |
+| `fontHeadingVariant`     | string  |                                          |
+| `buttonBorderRadius`     | number  |                                          |
+| `customCss`              | string  |                                          |
+| `shareTitle`             | string  |                                          |
+| `shareDescription`       | string  |                                          |
+| `summary`                | string  |                                          |
+| `locale`                 | enum    | `en`, `sv`, `da`, `de`, `nb`, `fr`, `ja` |
+| `emailSenderName`        | string  |                                          |
+| `smsSenderName`          | string  |                                          |
+| `calendarText`           | string  |                                          |
+| `ticketsPerPurchase`     | number  |                                          |
+| `locationName`           | string  |                                          |
+| `locationPlace`          | object  |                                          |
+| `workspaceId`            | number  |                                          |
 
 > All attributes are optional.
 

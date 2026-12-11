@@ -10,25 +10,15 @@ Update an existing image. Only the attributes you include are changed.
 
 ## Attributes
 
-| Attribute      | Type   | Description |
-| -------------- | ------ | ----------- |
-| `type`         | string |             |
-| `provider`     | string |             |
-| `public_id`    | string |             |
-| `url`          | string |             |
-| `base64`       | string |             |
-| `description`  | string |             |
-| `title`        | string |             |
-| `link`         | string |             |
-| `order`        | number |             |
-| `width`        | number |             |
-| `height`       | number |             |
-| `content`      | object |             |
-| `blockId`      | number |             |
-| `blockStyleId` | number |             |
-| `themeId`      | number |             |
-| `eventId`      | number |             |
-| `workspaceId`  | number |             |
+| Attribute     | Type   | Description                                          |
+| ------------- | ------ | ---------------------------------------------------- |
+| `title`       | string |                                                      |
+| `description` | string |                                                      |
+| `link`        | string | URL the image links to, where the block shows links. |
+| `alt`         | string | Alternative text for screen readers.                 |
+| `order`       | number |                                                      |
+| `width`       | number |                                                      |
+| `height`      | number |                                                      |
 
 > All attributes are optional.
 

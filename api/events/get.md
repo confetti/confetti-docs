@@ -67,6 +67,9 @@ interface Event {
   summary: string
   timeFormat: string
   locale: string
+  emailSenderName: string
+  smsSenderName: string
+  calendarText: string
   primaryColor: string
   contrastColor: string
   signupColor: string

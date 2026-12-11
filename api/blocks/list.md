@@ -53,6 +53,7 @@ interface Block {
   content: string
   order: number
   status: string
+  blockLinkId: number
 }
 ```
 
